@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Twitter archive (raw data + viewer)
+twitter-archive-data/
+
+# Generated data
+output/
+
+# OS
+.DS_Store
